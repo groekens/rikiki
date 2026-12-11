@@ -1,4 +1,4 @@
-const CACHE = 'rikiki-v24';
+const CACHE = 'rikiki-v25';
 
 // Le code de l'app. Servi réseau d'abord pour qu'une mise en ligne arrive
 // sans dépendre d'un bump de version, avec repli sur le cache hors ligne.
@@ -22,7 +22,9 @@ const STATIC = [
   './images/favicon.ico',
   './images/favicon-16x16.png',
   './images/favicon-32x32.png',
-  'https://fonts.googleapis.com/css2?family=Kreon:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap'
+  './fonts/fonts.css',
+  './fonts/dm-sans-normal-latin-1.woff2',
+  './fonts/kreon-normal-latin-3.woff2'
 ];
 
 // Auth et base de données ne doivent jamais passer par le cache: un jeton ou
